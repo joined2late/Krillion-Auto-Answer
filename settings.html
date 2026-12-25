@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-AU"><meta charset="utf-8"><title>Krillion Auto Answer · API settings</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:20px;width:350px;background:#09172b;color:#edf7ff;font:14px/1.45 "Segoe UI",sans-serif;color-scheme:dark}
+h1{font-size:20px;margin:0 0 16px}
+label{display:block;font-weight:600;margin:12px 0 6px}
+input,button,select{border:1px solid #385370;padding:10px;border-radius:8px;background:#132943;color:inherit;font:inherit}
+select,input{width:100%}
+button{font-weight:600;cursor:pointer;margin:14px 6px 0 0}
+button[type=submit]{background:#60e5ff;color:#082137}
+a,output{color:#60e5ff}
+output{display:block;margin-top:12px}
+p{color:#b3cae3;font-size:13px}
+</style>
+<h1>Krillion Auto Answer</h1>
+<form>
+<label for="provider">API provider</label>
+<select id="provider" disabled><option value="openai">OpenAI · GPT-5.4 mini</option><option value="claude">Anthropic · Claude Haiku 4.5</option><option value="gemini">Google · Gemini 3.1 Flash-Lite</option></select>
+<p id="info"></p>
+<a target="_blank" rel="noopener noreferrer">Manage API keys ↗</a>
+<label for="key">API key</label>
+<input id="key" type="password" autocomplete="off" spellcheck="false">
+<button type="submit">Save and use</button><button type="button" id="clear">Forget key</button>
+</form><output role="status"></output>
+<p>Only the selected provider receives game prompts and excluded answers. Keys clear on browser exit or extension reload. API usage may incur charges.</p>
+<script src="settings.js"></script></html>

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Krillion Auto Answer",
+  "version": "1.0.0",
+  "description": "Prepare and review answers for Krillion practice rounds with Claude, Gemini or OpenAI.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.openai.com/*",
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_popup": "settings.html",
+    "default_title": "Krillion Auto Answer settings"
+  },
+  "options_page": "settings.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://krillion.io/*",
+        "https://www.krillion.io/*"
+      ],
+      "js": [
+        "pick.js"
+      ]
+    }
+  ]
+}
