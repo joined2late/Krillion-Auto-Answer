@@ -1,8 +1,10 @@
 # Krillion Auto Answer
 
 > [!IMPORTANT]
-> I do not condon using this extension to give you a competetive advantage.
-Everything below this line is wri
+> I do not condone using this extension to give you a competetive advantage.
+
+This project was vibecoded with ChatGPT. Feel free to fork this repo and make your own versions. Everything below this line is written with Ai. Please direct any questions, queries, suggestions or concerns to: joined2late@gmail.com
+
 **[Download v1 for Edge and Chrome](https://github.com/joined2late/Krillion-Auto-Answer/releases/download/v1/Krillion-Auto-Answer-v1.zip)** · [Release notes](https://github.com/joined2late/Krillion-Auto-Answer/releases/tag/v1) · [Open Krillion](https://krillion.io/)
 
 Krillion Auto Answer is an unofficial browser extension for practising **Daily Dive**, **Unlimited Dive** and **Puffer Party**. It reads the visible category, asks your chosen AI provider for answers and fills the game’s answer box when it detects your turn. You can review a suggestion, swap it for another or let the extension submit it.
