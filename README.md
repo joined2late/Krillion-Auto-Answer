@@ -1,13 +1,15 @@
 # Krillion Auto Answer
 
+> [!IMPORTANT]
+> I do not condon using this extension to give you a competetive advantage.
+Everything below this line is wri
 **[Download v1 for Edge and Chrome](https://github.com/joined2late/Krillion-Auto-Answer/releases/download/v1/Krillion-Auto-Answer-v1.zip)** · [Release notes](https://github.com/joined2late/Krillion-Auto-Answer/releases/tag/v1) · [Open Krillion](https://krillion.io/)
 
 Krillion Auto Answer is an unofficial browser extension for practising **Daily Dive**, **Unlimited Dive** and **Puffer Party**. It reads the visible category, asks your chosen AI provider for answers and fills the game’s answer box when it detects your turn. You can review a suggestion, swap it for another or let the extension submit it.
 
 For example, suppose the category is *Name a fish*. A batch might include **salmon**, **wrasse**, **tuna** and **gurnard**. If someone has already used salmon, the extension tries to skip it. If you prefer a different suggestion, press **Next answer**. You can request another batch while keeping the current suggestion.
 
-> [!IMPORTANT]
-> Use this for solo practice or private rounds where everyone agrees and assistance is allowed. The extension is independent of Krillion. It cannot check the game’s complete answer list, predict a score or guarantee that an answer will count.
+
 
 ## Find what you need
 
